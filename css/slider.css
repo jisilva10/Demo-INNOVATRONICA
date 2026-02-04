@@ -1,0 +1,65 @@
+/* Partners / Logo Cloud Section */
+.partners-section {
+    background: #fcfcfc;
+    border-top: 1px solid #eee;
+    padding: 60px 0;
+    overflow: hidden;
+}
+
+.logo-cloud-wrapper {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+    overflow: hidden;
+    padding: 20px 0;
+    display: flex;
+}
+
+.slider-track {
+    display: flex;
+    gap: 50px;
+    animation: scroll 40s linear infinite;
+    width: max-content;
+}
+
+/* Pause animation on hover */
+.logo-cloud-wrapper:hover .slider-track {
+    animation-play-state: paused;
+}
+
+/* Main Logo Styles */
+.partner-logo {
+    height: 50px;
+    /* Increased base height slightly */
+    width: auto;
+    opacity: 0.9;
+    transition: transform 0.3s ease;
+    /* No filter: full color by default */
+}
+
+.partner-logo:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+/* Specific Logo Adjustments for Visibility */
+/* These logos are square/compact, so they need more height to match visual weight of others */
+img[alt="Baumer"],
+img[alt="Krohne"] {
+    height: 90px !important;
+    /* Force larger height for these specific logos */
+    max-height: 90px;
+    margin-top: -20px;
+    /* Center alignment adjustment if needed, or flex handles it */
+}
+
+/* Infinite Scroll Animation */
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
